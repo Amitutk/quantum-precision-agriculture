@@ -1,0 +1,600 @@
+{
+ "subfarm": {
+  "front": 31,
+  "curves": {
+   "PAD-SQA": [
+    {
+     "level": {
+      "P": 1,
+      "sweeps": 2,
+      "warm_sweeps": 1
+     },
+     "evals": 1441.3,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    },
+    {
+     "level": {
+      "P": 2,
+      "sweeps": 4,
+      "warm_sweeps": 2
+     },
+     "evals": 2682.5,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 6,
+      "warm_sweeps": 3
+     },
+     "evals": 6324.5,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 8,
+      "warm_sweeps": 4
+     },
+     "evals": 8005.6,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    },
+    {
+     "level": {
+      "P": 8,
+      "sweeps": 12,
+      "warm_sweeps": 6
+     },
+     "evals": 21916.5,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    }
+   ],
+   "SQA archive only": [
+    {
+     "level": {
+      "P": 1,
+      "sweeps": 2,
+      "warm_sweeps": 1
+     },
+     "evals": 541.9,
+     "hits": 11.6,
+     "hits_min": 7,
+     "hv": 0.9685137962500004
+    },
+    {
+     "level": {
+      "P": 2,
+      "sweeps": 4,
+      "warm_sweeps": 2
+     },
+     "evals": 2015.3,
+     "hits": 22.8,
+     "hits_min": 18,
+     "hv": 0.9779515845000002
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 6,
+      "warm_sweeps": 3
+     },
+     "evals": 5783.5,
+     "hits": 29.5,
+     "hits_min": 28,
+     "hv": 0.9794013762500005
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 8,
+      "warm_sweeps": 4
+     },
+     "evals": 7479.4,
+     "hits": 30.5,
+     "hits_min": 29,
+     "hv": 0.9794672607500002
+    },
+    {
+     "level": {
+      "P": 8,
+      "sweeps": 12,
+      "warm_sweeps": 6
+     },
+     "evals": 21400.2,
+     "hits": 30.9,
+     "hits_min": 30,
+     "hv": 0.9794992047500003
+    }
+   ],
+   "Random archive only": [
+    {
+     "level": {
+      "P": 1,
+      "sweeps": 2,
+      "warm_sweeps": 1
+     },
+     "evals": 539.8,
+     "hits": 0.3,
+     "hits_min": 0,
+     "hv": 0.8478190490000003
+    },
+    {
+     "level": {
+      "P": 2,
+      "sweeps": 4,
+      "warm_sweeps": 2
+     },
+     "evals": 1984.6,
+     "hits": 1.1,
+     "hits_min": 0,
+     "hv": 0.9166227647500003
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 6,
+      "warm_sweeps": 3
+     },
+     "evals": 5536.2,
+     "hits": 2.8,
+     "hits_min": 1,
+     "hv": 0.9456275840000001
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 8,
+      "warm_sweeps": 4
+     },
+     "evals": 7066.8,
+     "hits": 3.3,
+     "hits_min": 1,
+     "hv": 0.9513309190000003
+    },
+    {
+     "level": {
+      "P": 8,
+      "sweeps": 12,
+      "warm_sweeps": 6
+     },
+     "evals": 18248.6,
+     "hits": 8.5,
+     "hits_min": 3,
+     "hv": 0.9670809747500003
+    }
+   ],
+   "Random + block polish": [
+    {
+     "level": {
+      "P": 1,
+      "sweeps": 2,
+      "warm_sweeps": 1
+     },
+     "evals": 2362.5,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    },
+    {
+     "level": {
+      "P": 2,
+      "sweeps": 4,
+      "warm_sweeps": 2
+     },
+     "evals": 3545.5,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 6,
+      "warm_sweeps": 3
+     },
+     "evals": 6947.9,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 8,
+      "warm_sweeps": 4
+     },
+     "evals": 8437.8,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    },
+    {
+     "level": {
+      "P": 8,
+      "sweeps": 12,
+      "warm_sweeps": 6
+     },
+     "evals": 19351.0,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    }
+   ],
+   "MOEA/D": [
+    {
+     "level": 10,
+     "evals": 1155.0,
+     "hits": 21.3,
+     "hits_min": 18,
+     "hv": 0.9764548750000002
+    },
+    {
+     "level": 25,
+     "evals": 2730.0,
+     "hits": 29.3,
+     "hits_min": 26,
+     "hv": 0.9793118665000003
+    },
+    {
+     "level": 50,
+     "evals": 5355.0,
+     "hits": 30.6,
+     "hits_min": 30,
+     "hv": 0.9794958772500003
+    },
+    {
+     "level": 100,
+     "evals": 10605.0,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    },
+    {
+     "level": 200,
+     "evals": 21105.0,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    },
+    {
+     "level": 400,
+     "evals": 42105.0,
+     "hits": 31.0,
+     "hits_min": 31,
+     "hv": 0.9794995375000003
+    }
+   ]
+  }
+ },
+ "fullfarm": {
+  "front": 197,
+  "curves": {
+   "PAD-SQA": [
+    {
+     "level": {
+      "P": 1,
+      "sweeps": 2,
+      "warm_sweeps": 1
+     },
+     "evals": 2147.8,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    },
+    {
+     "level": {
+      "P": 2,
+      "sweeps": 4,
+      "warm_sweeps": 2
+     },
+     "evals": 4376.8,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 6,
+      "warm_sweeps": 3
+     },
+     "evals": 10803.0,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 8,
+      "warm_sweeps": 4
+     },
+     "evals": 13813.8,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    },
+    {
+     "level": {
+      "P": 8,
+      "sweeps": 12,
+      "warm_sweeps": 6
+     },
+     "evals": 38858.8,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    }
+   ],
+   "SQA archive only": [
+    {
+     "level": {
+      "P": 1,
+      "sweeps": 2,
+      "warm_sweeps": 1
+     },
+     "evals": 1000.8,
+     "hits": 52.4,
+     "hits_min": 37,
+     "hv": 1.0028439465000003
+    },
+    {
+     "level": {
+      "P": 2,
+      "sweeps": 4,
+      "warm_sweeps": 2
+     },
+     "evals": 3550.6,
+     "hits": 143.8,
+     "hits_min": 124,
+     "hv": 1.0085239890000004
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 6,
+      "warm_sweeps": 3
+     },
+     "evals": 10079.4,
+     "hits": 174.0,
+     "hits_min": 156,
+     "hv": 1.0093964595000002
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 8,
+      "warm_sweeps": 4
+     },
+     "evals": 13149.6,
+     "hits": 195.8,
+     "hits_min": 194,
+     "hv": 1.0094703300000003
+    },
+    {
+     "level": {
+      "P": 8,
+      "sweeps": 12,
+      "warm_sweeps": 6
+     },
+     "evals": 38202.8,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    }
+   ],
+   "Random archive only": [
+    {
+     "level": {
+      "P": 1,
+      "sweeps": 2,
+      "warm_sweeps": 1
+     },
+     "evals": 768.6,
+     "hits": 4.4,
+     "hits_min": 0,
+     "hv": 0.9417330780000002
+    },
+    {
+     "level": {
+      "P": 2,
+      "sweeps": 4,
+      "warm_sweeps": 2
+     },
+     "evals": 2306.8,
+     "hits": 7.4,
+     "hits_min": 1,
+     "hv": 0.9779815320000003
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 6,
+      "warm_sweeps": 3
+     },
+     "evals": 6042.0,
+     "hits": 13.6,
+     "hits_min": 0,
+     "hv": 0.9882934545000003
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 8,
+      "warm_sweeps": 4
+     },
+     "evals": 7662.2,
+     "hits": 20.8,
+     "hits_min": 0,
+     "hv": 0.9927469805000003
+    },
+    {
+     "level": {
+      "P": 8,
+      "sweeps": 12,
+      "warm_sweeps": 6
+     },
+     "evals": 19496.6,
+     "hits": 60.0,
+     "hits_min": 33,
+     "hv": 1.0043399905000003
+    }
+   ],
+   "Random + block polish": [
+    {
+     "level": {
+      "P": 1,
+      "sweeps": 2,
+      "warm_sweeps": 1
+     },
+     "evals": 2635.0,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    },
+    {
+     "level": {
+      "P": 2,
+      "sweeps": 4,
+      "warm_sweeps": 2
+     },
+     "evals": 3969.8,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 6,
+      "warm_sweeps": 3
+     },
+     "evals": 7600.4,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    },
+    {
+     "level": {
+      "P": 4,
+      "sweeps": 8,
+      "warm_sweeps": 4
+     },
+     "evals": 9140.0,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    },
+    {
+     "level": {
+      "P": 8,
+      "sweeps": 12,
+      "warm_sweeps": 6
+     },
+     "evals": 20642.2,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    }
+   ],
+   "MOEA/D": [
+    {
+     "level": 10,
+     "evals": 1155.0,
+     "hits": 11.4,
+     "hits_min": 6,
+     "hv": 0.9749581655000001
+    },
+    {
+     "level": 25,
+     "evals": 2730.0,
+     "hits": 52.8,
+     "hits_min": 39,
+     "hv": 1.0030848575000002
+    },
+    {
+     "level": 50,
+     "evals": 5355.0,
+     "hits": 104.6,
+     "hits_min": 88,
+     "hv": 1.0066086800000005
+    },
+    {
+     "level": 100,
+     "evals": 10605.0,
+     "hits": 148.2,
+     "hits_min": 138,
+     "hv": 1.0087875270000002
+    },
+    {
+     "level": 200,
+     "evals": 21105.0,
+     "hits": 176.0,
+     "hits_min": 171,
+     "hv": 1.0094237450000003
+    },
+    {
+     "level": 400,
+     "evals": 42105.0,
+     "hits": 188.8,
+     "hits_min": 187,
+     "hv": 1.0094623440000003
+    }
+   ],
+   "MOEA/D + block merge": [
+    {
+     "level": 5,
+     "evals": 1260.0,
+     "hits": 60.4,
+     "hits_min": 46,
+     "hv": 0.9947068780000002
+    },
+    {
+     "level": 10,
+     "evals": 2310.0,
+     "hits": 114.8,
+     "hits_min": 77,
+     "hv": 1.0062293450000002
+    },
+    {
+     "level": 25,
+     "evals": 5460.0,
+     "hits": 186.6,
+     "hits_min": 165,
+     "hv": 1.009028438
+    },
+    {
+     "level": 50,
+     "evals": 10710.0,
+     "hits": 196.8,
+     "hits_min": 196,
+     "hv": 1.0094736575000003
+    },
+    {
+     "level": 100,
+     "evals": 21210.0,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    },
+    {
+     "level": 200,
+     "evals": 42210.0,
+     "hits": 197.0,
+     "hits_min": 197,
+     "hv": 1.0094736575000003
+    }
+   ]
+  }
+ }
+}

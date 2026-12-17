@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+# virtual environments
+venv*/
+.venv/
+# credentials: never commit IBM Quantum keys or account files
+.qiskit/
+qiskit-ibm.json
+*.env
+.env
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

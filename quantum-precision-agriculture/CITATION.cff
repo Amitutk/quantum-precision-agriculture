@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this archive."
+title: "Code and data for: Comparative Analysis of Classical and Quantum-Assisted Algorithms for Multiobjective Resource Allocation in Precision Agriculture"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+authors:
+  - family-names: "<Family name>"
+    given-names: "<Given name>"
+    affiliation: "<Affiliation>"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+keywords:
+  - precision agriculture
+  - multiobjective optimization
+  - QAOA
+  - quantum annealing
+  - sensor fusion
